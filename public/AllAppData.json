@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113",
+    "title": "PhotoEdit Pro",
+    "companyName": "Creative Labs Inc",
+    "id": 1,
+    "description": "Professional photo editing suite with advanced filters, AI-powered enhancements, and batch processing capabilities for stunning results.",
+    "size": 45,
+    "reviews": 12847,
+    "ratingAvg": 4.6,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 256 },
+      { "name": "2 star", "count": 512 },
+      { "name": "3 star", "count": 1540 },
+      { "name": "4 star", "count": 3847 },
+      { "name": "5 star", "count": 6692 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3",
+    "title": "Fitness Tracker Elite",
+    "companyName": "HealthTech Solutions",
+    "id": 2,
+    "description": "Track your workouts, calories, and health metrics with precision. Sync with wearables and get personalized fitness recommendations.",
+    "size": 32,
+    "reviews": 28934,
+    "ratingAvg": 4.8,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 289 },
+      { "name": "2 star", "count": 578 },
+      { "name": "3 star", "count": 2314 },
+      { "name": "4 star", "count": 8680 },
+      { "name": "5 star", "count": 17073 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c",
+    "title": "MusicStream Plus",
+    "companyName": "AudioWave Media",
+    "id": 3,
+    "description": "Stream millions of songs, create playlists, and discover new music with AI-powered recommendations tailored to your taste.",
+    "size": 58,
+    "reviews": 45621,
+    "ratingAvg": 4.5,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 912 },
+      { "name": "2 star", "count": 1368 },
+      { "name": "3 star", "count": 4562 },
+      { "name": "4 star", "count": 13686 },
+      { "name": "5 star", "count": 25093 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+    "title": "Budget Manager Pro",
+    "companyName": "FinanceFirst Apps",
+    "id": 4,
+    "description": "Manage your finances effortlessly with expense tracking, budget planning, and detailed financial reports all in one place.",
+    "size": 28,
+    "reviews": 18456,
+    "ratingAvg": 4.7,
+    "downloads": 3200000,
+    "ratings": [
+      { "name": "1 star", "count": 184 },
+      { "name": "2 star", "count": 369 },
+      { "name": "3 star", "count": 1476 },
+      { "name": "4 star", "count": 5537 },
+      { "name": "5 star", "count": 10890 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+    "title": "CodeMaster IDE",
+    "companyName": "DevTools Corporation",
+    "id": 5,
+    "description": "Powerful integrated development environment with syntax highlighting, debugging tools, and support for 50+ programming languages.",
+    "size": 125,
+    "reviews": 9823,
+    "ratingAvg": 4.9,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 98 },
+      { "name": "2 star", "count": 196 },
+      { "name": "3 star", "count": 589 },
+      { "name": "4 star", "count": 1964 },
+      { "name": "5 star", "count": 6976 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1551434678-e076c223a692",
+    "title": "TaskFlow Organizer",
+    "companyName": "Productivity Plus",
+    "id": 6,
+    "description": "Organize your tasks, projects, and team collaboration with intuitive kanban boards and deadline tracking features.",
+    "size": 35,
+    "reviews": 22341,
+    "ratingAvg": 4.6,
+    "downloads": 4100000,
+    "ratings": [
+      { "name": "1 star", "count": 447 },
+      { "name": "2 star", "count": 670 },
+      { "name": "3 star", "count": 2234 },
+      { "name": "4 star", "count": 6702 },
+      { "name": "5 star", "count": 12288 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Language Learning Hub",
+    "companyName": "EduTech Global",
+    "id": 7,
+    "description": "Learn 30+ languages with interactive lessons, native speaker audio, and gamified progress tracking to keep you motivated.",
+    "size": 67,
+    "reviews": 34567,
+    "ratingAvg": 4.7,
+    "downloads": 7800000,
+    "ratings": [
+      { "name": "1 star", "count": 691 },
+      { "name": "2 star", "count": 1037 },
+      { "name": "3 star", "count": 3457 },
+      { "name": "4 star", "count": 10370 },
+      { "name": "5 star", "count": 19012 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1557821552-17105176677c",
+    "title": "Recipe Master",
+    "companyName": "Culinary Apps Ltd",
+    "id": 8,
+    "description": "Discover thousands of recipes with step-by-step instructions, meal planning tools, and smart grocery list generation.",
+    "size": 42,
+    "reviews": 16789,
+    "ratingAvg": 4.5,
+    "downloads": 2900000,
+    "ratings": [
+      { "name": "1 star", "count": 336 },
+      { "name": "2 star", "count": 671 },
+      { "name": "3 star", "count": 2518 },
+      { "name": "4 star", "count": 5047 },
+      { "name": "5 star", "count": 8217 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3",
+    "title": "Weather Now Pro",
+    "companyName": "SkyWatch Technologies",
+    "id": 9,
+    "description": "Accurate weather forecasts with hourly updates, radar maps, severe weather alerts, and 15-day predictions for any location.",
+    "size": 25,
+    "reviews": 41253,
+    "ratingAvg": 4.4,
+    "downloads": 8500000,
+    "ratings": [
+      { "name": "1 star", "count": 1238 },
+      { "name": "2 star", "count": 1650 },
+      { "name": "3 star", "count": 4950 },
+      { "name": "4 star", "count": 12376 },
+      { "name": "5 star", "count": 21039 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1526498460520-4c246339dccb",
+    "title": "Meditation & Sleep",
+    "companyName": "Mindful Living Co",
+    "id": 10,
+    "description": "Guided meditation sessions, sleep stories, and calming soundscapes to reduce stress and improve your mental wellbeing.",
+    "size": 48,
+    "reviews": 27894,
+    "ratingAvg": 4.8,
+    "downloads": 6200000,
+    "ratings": [
+      { "name": "1 star", "count": 279 },
+      { "name": "2 star", "count": 558 },
+      { "name": "3 star", "count": 2232 },
+      { "name": "4 star", "count": 8368 },
+      { "name": "5 star", "count": 16457 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+    "title": "Analytics Dashboard",
+    "companyName": "DataViz Solutions",
+    "id": 11,
+    "description": "Visualize your business data with interactive charts, real-time analytics, and customizable reporting tools for informed decisions.",
+    "size": 78,
+    "reviews": 8934,
+    "ratingAvg": 4.6,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 179 },
+      { "name": "2 star", "count": 268 },
+      { "name": "3 star", "count": 894 },
+      { "name": "4 star", "count": 2680 },
+      { "name": "5 star", "count": 4913 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b",
+    "title": "Note Taking Pro",
+    "companyName": "NoteMakers Inc",
+    "id": 12,
+    "description": "Capture ideas with rich text formatting, voice notes, sketches, and seamless sync across all your devices.",
+    "size": 38,
+    "reviews": 19876,
+    "ratingAvg": 4.7,
+    "downloads": 3800000,
+    "ratings": [
+      { "name": "1 star", "count": 199 },
+      { "name": "2 star", "count": 397 },
+      { "name": "3 star", "count": 1589 },
+      { "name": "4 star", "count": 5962 },
+      { "name": "5 star", "count": 11729 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0",
+    "title": "Video Editor Max",
+    "companyName": "MediaPro Studios",
+    "id": 13,
+    "description": "Create professional videos with timeline editing, transitions, effects, and 4K export capabilities for content creators.",
+    "size": 156,
+    "reviews": 14523,
+    "ratingAvg": 4.5,
+    "downloads": 2300000,
+    "ratings": [
+      { "name": "1 star", "count": 290 },
+      { "name": "2 star", "count": 581 },
+      { "name": "3 star", "count": 2178 },
+      { "name": "4 star", "count": 4357 },
+      { "name": "5 star", "count": 7117 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3",
+    "title": "Travel Planner",
+    "companyName": "Wanderlust Apps",
+    "id": 14,
+    "description": "Plan your perfect trip with itinerary builders, flight tracking, hotel bookings, and offline maps for seamless travel.",
+    "size": 52,
+    "reviews": 25678,
+    "ratingAvg": 4.6,
+    "downloads": 4700000,
+    "ratings": [
+      { "name": "1 star", "count": 513 },
+      { "name": "2 star", "count": 770 },
+      { "name": "3 star", "count": 2568 },
+      { "name": "4 star", "count": 7703 },
+      { "name": "5 star", "count": 14124 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3",
+    "title": "Password Vault",
+    "companyName": "SecureNet Security",
+    "id": 15,
+    "description": "Store and manage all your passwords securely with military-grade encryption and biometric authentication protection.",
+    "size": 29,
+    "reviews": 31245,
+    "ratingAvg": 4.9,
+    "downloads": 5600000,
+    "ratings": [
+      { "name": "1 star", "count": 312 },
+      { "name": "2 star", "count": 625 },
+      { "name": "3 star", "count": 1562 },
+      { "name": "4 star", "count": 6249 },
+      { "name": "5 star", "count": 22497 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0",
+    "title": "PDF Scanner Plus",
+    "companyName": "DocuScan Technologies",
+    "id": 16,
+    "description": "Scan documents with your camera, convert to PDF, add signatures, and share instantly with OCR text recognition.",
+    "size": 44,
+    "reviews": 20134,
+    "ratingAvg": 4.4,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 603 },
+      { "name": "2 star", "count": 805 },
+      { "name": "3 star", "count": 3020 },
+      { "name": "4 star", "count": 6040 },
+      { "name": "5 star", "count": 9666 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    "title": "Workout Timer Pro",
+    "companyName": "FitTime Apps",
+    "id": 17,
+    "description": "Customizable interval timers for HIIT, Tabata, and circuit training with voice coaching and progress tracking features.",
+    "size": 22,
+    "reviews": 15789,
+    "ratingAvg": 4.7,
+    "downloads": 2800000,
+    "ratings": [
+      { "name": "1 star", "count": 158 },
+      { "name": "2 star", "count": 316 },
+      { "name": "3 star", "count": 1263 },
+      { "name": "4 star", "count": 4737 },
+      { "name": "5 star", "count": 9315 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+    "title": "Team Chat Connect",
+    "companyName": "CollabSoft Inc",
+    "id": 18,
+    "description": "Real-time messaging for teams with channels, file sharing, video calls, and integrations with popular workplace tools.",
+    "size": 61,
+    "reviews": 18932,
+    "ratingAvg": 4.5,
+    "downloads": 3300000,
+    "ratings": [
+      { "name": "1 star", "count": 379 },
+      { "name": "2 star", "count": 758 },
+      { "name": "3 star", "count": 2840 },
+      { "name": "4 star", "count": 5680 },
+      { "name": "5 star", "count": 9275 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42",
+    "title": "Calorie Counter",
+    "companyName": "NutritionTrack Labs",
+    "id": 19,
+    "description": "Track your daily nutrition with barcode scanning, meal logging, and macro tracking to achieve your health goals.",
+    "size": 36,
+    "reviews": 29567,
+    "ratingAvg": 4.6,
+    "downloads": 5400000,
+    "ratings": [
+      { "name": "1 star", "count": 591 },
+      { "name": "2 star", "count": 887 },
+      { "name": "3 star", "count": 2957 },
+      { "name": "4 star", "count": 8870 },
+      { "name": "5 star", "count": 16262 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
+    "title": "E-Book Reader",
+    "companyName": "ReadMore Digital",
+    "id": 20,
+    "description": "Read thousands of books with customizable fonts, night mode, bookmarks, and sync your reading progress across devices.",
+    "size": 33,
+    "reviews": 23456,
+    "ratingAvg": 4.8,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 235 },
+      { "name": "2 star", "count": 469 },
+      { "name": "3 star", "count": 1876 },
+      { "name": "4 star", "count": 7037 },
+      { "name": "5 star", "count": 13839 }
+    ]
+  }
+]
