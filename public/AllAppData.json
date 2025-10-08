@@ -1,10 +1,10 @@
 [
   {
-    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113",
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=200&h=200&fit=crop",
     "title": "PhotoEdit Pro",
     "companyName": "Creative Labs Inc",
     "id": 1,
-    "description": "Professional photo editing suite with advanced filters, AI-powered enhancements, and batch processing capabilities for stunning results.",
+    "description": "PhotoEdit Pro is a comprehensive photo editing application designed for both amateur photographers and professional designers who demand precision and creativity in their work. This powerful suite combines advanced editing tools with an intuitive interface that makes complex adjustments accessible to everyone. With over 150 professional-grade filters, you can transform ordinary photos into stunning masterpieces with just a few taps. The AI-powered enhancement engine automatically analyzes your images and suggests optimal adjustments for exposure, color balance, and sharpness, saving you hours of manual editing time. Batch processing capabilities allow you to apply the same edits to hundreds of photos simultaneously, perfect for event photographers and social media managers. The app includes advanced features like layer support, masking tools, selective color adjustments, and perspective correction. You can remove unwanted objects seamlessly, add text with custom fonts, create collages, and export in multiple formats including RAW. The cloud sync feature ensures your projects are always backed up and accessible across all your devices. Whether you're editing portraits, landscapes, or product photography, PhotoEdit Pro provides all the tools you need to achieve professional results.",
     "size": 45,
     "reviews": 12847,
     "ratingAvg": 4.6,
@@ -18,29 +18,122 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3",
-    "title": "Fitness Tracker Elite",
-    "companyName": "HealthTech Solutions",
-    "id": 2,
-    "description": "Track your workouts, calories, and health metrics with precision. Sync with wearables and get personalized fitness recommendations.",
-    "size": 32,
-    "reviews": 28934,
-    "ratingAvg": 4.8,
-    "downloads": 5000000,
+    "image": "https://i.pinimg.com/736x/b9/36/2a/b9362aa068767cafe9fc85c1d391a3a4.jpg",
+    "title": "Chatly Pro",
+    "companyName": "Chatly Inc.",
+    "id": 101,
+    "description": "Chatly Pro is a powerful, AI-enhanced messaging app designed for real-time, secure communication across the globe. With its sleek interface, users can send text messages, voice notes, images, and files instantly. The app supports end-to-end encryption to protect privacy, group chats with advanced moderation tools, and seamless synchronization across devices. In addition, Chatly Pro includes features like message scheduling, disappearing messages, multimedia support including GIFs, stickers, and video clips, and integration with external cloud storage providers. Users can customize themes, set status messages, and use built-in translation to chat across different languages. It also offers smart replies powered by AI, automatic summarization of long chats, and adaptive notification settings to reduce distractions. Whether you’re using it for casual chatting with friends or for team collaboration, Chatly Pro aims to be fast, reliable, and feature-rich.LearnBuddy is an educational app designed to make learning fun, engaging, and effective for students of all ages. It offers interactive lessons across subjects such as mathematics, science, language arts, history, and coding. Lessons are broken down into bite-sized modules, with quizzes, flashcards, and gamified challenges. The app tracks progress, identifies weak areas, and recommends revision materials. It also supports video lectures, practice problems, adaptive difficulty, and peer comparison features. Teachers can create classes, assign homework, view analytics, and send feedback. For parents, LearnBuddy offers progress reports and tips to support learning at home. The app fosters daily learning habits by rewarding streaks, achievements, and virtual badges. With offline access, multilingual support, and rich media content, LearnBuddy aims to supplement classroom learning and help students grow confidently.",
+    "size": 45.8,
+    "reviews": 15892,
+    "ratingAvg": 4.6,
+    "downloads": 2500000,
     "ratings": [
-      { "name": "1 star", "count": 289 },
-      { "name": "2 star", "count": 578 },
-      { "name": "3 star", "count": 2314 },
-      { "name": "4 star", "count": 8680 },
-      { "name": "5 star", "count": 17073 }
+      { "name": "1 star", "count": 320 },
+      { "name": "2 star", "count": 280 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 11392 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c",
+    "image": "https://assets.promptbase.com/DALLE_IMAGES%2FbKJUPbeKdfP7Qat5yC7MuQXEkGm1%2Fresized%2F1679775925490_800x800.webp?alt=media&token=ecc16955-99b7-47ba-b527-71a2714bd1e3",
+    "title": "FitTrack",
+    "companyName": "HealthWave Ltd.",
+    "id": 102,
+    "description": "FitTrack is your all-in-one fitness companion that monitors your workouts, tracks your nutrition, and helps you build healthier habits. You can log daily activities such as running, cycling, swimming, and strength training, and see your calorie burn, distance, pace, and heart rate trends over time. The nutrition module lets you scan barcodes, search food databases, or manually enter meals, giving you macro and micronutrient breakdowns. FitTrack also includes guided workout routines, video tutorials by certified fitness coaches, and adaptive plans that evolve based on your progress. Social features let you join challenges, compete with friends, or share milestones. The app offers reminders, habit streaks, and sleep tracking integration. With its visual dashboards and motivational insights, FitTrack aims to support users from beginners to advanced athletes in reaching their health goals.LearnBuddy is an educational app designed to make learning fun, engaging, and effective for students of all ages. It offers interactive lessons across subjects such as mathematics, science, language arts, history, and coding. Lessons are broken down into bite-sized modules, with quizzes, flashcards, and gamified challenges. The app tracks progress, identifies weak areas, and recommends revision materials. It also supports video lectures, practice problems, adaptive difficulty, and peer comparison features. Teachers can create classes, assign homework, view analytics, and send feedback. For parents, LearnBuddy offers progress reports and tips to support learning at home. The app fosters daily learning habits by rewarding streaks, achievements, and virtual badges. With offline access, multilingual support, and rich media content, LearnBuddy aims to supplement classroom learning and help students grow confidently.",
+    "size": 38.4,
+    "reviews": 10234,
+    "ratingAvg": 4.3,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 370 },
+      { "name": "3 star", "count": 890 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 6424 }
+    ]
+  },
+  {
+    "image": "https://99designs-blog.imgix.net/blog/wp-content/uploads/2017/04/attachment_50177319-e1492539710239.png?auto=format&q=60&fit=max&w=930",
+    "title": "PhotoMaster",
+    "companyName": "PixelCraft Studios",
+    "id": 103,
+    "description": "PhotoMaster is a creative photo editing app for both casual users and enthusiasts. It supports filters, adjustment tools (brightness, contrast, saturation, hue), curves, selective edits, and advanced tools such as healing brush, clone stamp, dodge & burn. You can layer filters, add text overlays, stickers, frames, and artistic effects. The app also offers AI-powered enhancements like sky replacement, automatic color balance, portrait segmentation, and background blur. For those who enjoy creative editing, PhotoMaster includes blend modes, double exposure, masking, and selective color isolation. The app also has export presets, gallery management, and built-in sharing to social media platforms. It’s designed to strike a balance between powerful functionality and user friendliness, so novices and pros alike can enjoy creative editing on the go.LearnBuddy is an educational app designed to make learning fun, engaging, and effective for students of all ages. It offers interactive lessons across subjects such as mathematics, science, language arts, history, and coding. Lessons are broken down into bite-sized modules, with quizzes, flashcards, and gamified challenges. The app tracks progress, identifies weak areas, and recommends revision materials. It also supports video lectures, practice problems, adaptive difficulty, and peer comparison features. Teachers can create classes, assign homework, view analytics, and send feedback. For parents, LearnBuddy offers progress reports and tips to support learning at home. The app fosters daily learning habits by rewarding streaks, achievements, and virtual badges. With offline access, multilingual support, and rich media content, LearnBuddy aims to supplement classroom learning and help students grow confidently.",
+    "size": 55.1,
+    "reviews": 23780,
+    "ratingAvg": 4.7,
+    "downloads": 3100000,
+    "ratings": [
+      { "name": "1 star", "count": 450 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 6100 },
+      { "name": "5 star", "count": 16630 }
+    ]
+  },
+  {
+    "image": "https://99designs-blog.imgix.net/blog/wp-content/uploads/2017/04/Capp.jpg?auto=format&q=60&fit=max&w=930",
+    "title": "LearnBuddy",
+    "companyName": "BrightPath Education",
+    "id": 104,
+    "description": "LearnBuddy is an educational app designed to make learning fun, engaging, and effective for students of all ages. It offers interactive lessons across subjects such as mathematics, science, language arts, history, and coding. Lessons are broken down into bite-sized modules, with quizzes, flashcards, and gamified challenges. The app tracks progress, identifies weak areas, and recommends revision materials. It also supports video lectures, practice problems, adaptive difficulty, and peer comparison features. Teachers can create classes, assign homework, view analytics, and send feedback. For parents, LearnBuddy offers progress reports and tips to support learning at home. The app fosters daily learning habits by rewarding streaks, achievements, and virtual badges. With offline access, multilingual support, and rich media content, LearnBuddy aims to supplement classroom learning and help students grow confidently.LearnBuddy is an educational app designed to make learning fun, engaging, and effective for students of all ages. It offers interactive lessons across subjects such as mathematics, science, language arts, history, and coding. Lessons are broken down into bite-sized modules, with quizzes, flashcards, and gamified challenges. The app tracks progress, identifies weak areas, and recommends revision materials. It also supports video lectures, practice problems, adaptive difficulty, and peer comparison features. Teachers can create classes, assign homework, view analytics, and send feedback. For parents, LearnBuddy offers progress reports and tips to support learning at home. The app fosters daily learning habits by rewarding streaks, achievements, and virtual badges. With offline access, multilingual support, and rich media content, LearnBuddy aims to supplement classroom learning and help students grow confidently.",
+    "size": 62.7,
+    "reviews": 15800,
+    "ratingAvg": 4.5,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 5100 },
+      {
+        "name": "5 star",
+        "count": 91150
+      }
+    ]
+  },
+  {
+    "image": "https://99designs-blog.imgix.net/blog/wp-content/uploads/2017/04/attachment_82290822-e1492536097660.png?auto=format&q=60&fit=max&w=930",
+    "title": "WalletGuard",
+    "companyName": "SecureFin Tech",
+    "id": 105,
+    "description": "WalletGuard is a secure personal finance and budgeting app that helps users manage income, expenses, savings, and investments all in one place. With banking integrations, you can automatically fetch transactions, categorize them, and see visual breakdowns by category. The budgeting module allows you to set monthly budgets, receive alerts when nearing limits, and track progress. You can also plan savings goals, track loans, and simulate future financial scenarios. For advanced users, WalletGuard offers investment tracking, net worth calculation, and crypto portfolio integration. It offers strong encryption, biometric login, multi-device sync, and backup options. Users can schedule recurring payments, export reports, and receive personalized insights and tips based on spending patterns. Whether you’re trying to save, invest, or just stay on top of your finances, WalletGuard aims to be your trusted companion.LearnBuddy is an educational app designed to make learning fun, engaging, and effective for students of all ages. It offers interactive lessons across subjects such as mathematics, science, language arts, history, and coding. Lessons are broken down into bite-sized modules, with quizzes, flashcards, and gamified challenges. The app tracks progress, identifies weak areas, and recommends revision materials. It also supports video lectures, practice problems, adaptive difficulty, and peer comparison features. Teachers can create classes, assign homework, view analytics, and send feedback. For parents, LearnBuddy offers progress reports and tips to support learning at home. The app fosters daily learning habits by rewarding streaks, achievements, and virtual badges. With offline access, multilingual support, and rich media content, LearnBuddy aims to supplement classroom learning and help students grow confidently.",
+    "size": 29.9,
+    "reviews": 8345,
+    "ratingAvg": 4.4,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 670 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 4575 }
+    ]
+  },
+  {
+    "image": "https://images.applypixels.com/images/originals/721bc6a7-99f1-416f-8d8d-5297c4efdf73.png",
+    "title": "TravelExplorer",
+    "companyName": "WanderWise Ltd.",
+    "id": 106,
+    "description": "TravelExplorer is an app for travelers who want to plan, book, and share their journeys. It lets users search flights, hotels, and car rentals; build itineraries; find attractions and tours; and discover local experiences. The app includes offline maps, an AI recommendation engine, travel guides, and social features for sharing travel stories, photos, and tips. You can create day plans, see weather forecasts, local transport info, translation tools, and currency converters. TravelExplorer also offers expense tracking during trips, itinerary synchronization, and push alerts for flight delays or gate changes. It supports multi-city travel, group trip collaboration, and itinerary sharing with friends. The aim is to unify all travel planning and on-trip management in one intuitive, feature-rich app for globetrotters around the world.LearnBuddy is an educational app designed to make learning fun, engaging, and effective for students of all ages. It offers interactive lessons across subjects such as mathematics, science, language arts, history, and coding. Lessons are broken down into bite-sized modules, with quizzes, flashcards, and gamified challenges. The app tracks progress, identifies weak areas, and recommends revision materials. It also supports video lectures, practice problems, adaptive difficulty, and peer comparison features. Teachers can create classes, assign homework, view analytics, and send feedback. For parents, LearnBuddy offers progress reports and tips to support learning at home. The app fosters daily learning habits by rewarding streaks, achievements, and virtual badges. With offline access, multilingual support, and rich media content, LearnBuddy aims to supplement classroom learning and help students grow confidently.",
+    "size": 48.3,
+    "reviews": 12987,
+    "ratingAvg": 4.5,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 320 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 7467 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1614680376593-902f74cf0d41?w=200&h=200&fit=crop",
     "title": "MusicStream Plus",
     "companyName": "AudioWave Media",
     "id": 3,
-    "description": "Stream millions of songs, create playlists, and discover new music with AI-powered recommendations tailored to your taste.",
+    "description": "MusicStream Plus delivers an unparalleled music listening experience with access to over 70 million songs spanning every genre imaginable, from classical symphonies to the latest chart-topping hits. Our revolutionary AI-powered recommendation engine analyzes your listening habits, mood, and preferences to create personalized playlists that introduce you to new artists and songs you'll love. The app features lossless audio streaming for audiophiles who demand the highest sound quality, with support for various audio formats and equalizer presets optimized for different headphone types. Create unlimited playlists, organize your music library with custom tags and folders, and discover new music through curated editorial playlists created by music experts worldwide. The lyrics feature displays synchronized, scrolling lyrics for millions of songs, so you can sing along or understand the meaning behind your favorite tracks. Download songs for offline listening, perfect for flights, commutes, or areas with limited connectivity. The social sharing features let you share your favorite discoveries with friends, see what others are listening to, and collaborate on shared playlists for parties or road trips. Integration with smart speakers and car systems ensures your music follows you everywhere. Premium features include ad-free listening, unlimited skips, and the ability to play any song on demand. Whether you're working out, relaxing, or hosting a party, MusicStream Plus is your perfect soundtrack.",
     "size": 58,
     "reviews": 45621,
     "ratingAvg": 4.5,
@@ -54,11 +147,29 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=200&h=200&fit=crop",
+    "title": "Fitness Tracker Elite",
+    "companyName": "HealthTech Solutions",
+    "id": 2,
+    "description": "Fitness Tracker Elite revolutionizes the way you approach health and fitness by providing comprehensive tracking and analysis tools that help you understand your body better than ever before. This application seamlessly integrates with all major fitness wearables and smartwatches, collecting data about your heart rate, steps, calories burned, sleep patterns, and exercise intensity throughout the day. The intelligent algorithm learns from your habits and creates personalized workout plans that adapt to your progress, ensuring you're always challenged but never overwhelmed. Track over 100 different exercise types including running, cycling, swimming, weightlifting, yoga, and high-intensity interval training with detailed metrics for each activity. The nutrition tracker includes a database of over 2 million foods, making it easy to log meals and monitor your macronutrient intake. Set custom goals for weight loss, muscle gain, or general wellness, and receive daily reminders and motivational notifications to keep you on track. The social features allow you to connect with friends, join challenges, and share achievements, creating a supportive community that celebrates your progress. Advanced analytics provide insights into your performance trends, recovery times, and optimal training windows. Whether you're a beginner starting your fitness journey or an athlete optimizing performance, Fitness Tracker Elite is your complete health companion.",
+    "size": 32,
+    "reviews": 28934,
+    "ratingAvg": 4.8,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 289 },
+      { "name": "2 star", "count": 578 },
+      { "name": "3 star", "count": 2314 },
+      { "name": "4 star", "count": 8680 },
+      { "name": "5 star", "count": 17073 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=200&h=200&fit=crop",
     "title": "Budget Manager Pro",
     "companyName": "FinanceFirst Apps",
     "id": 4,
-    "description": "Manage your finances effortlessly with expense tracking, budget planning, and detailed financial reports all in one place.",
+    "description": "Budget Manager Pro empowers you to take complete control of your financial life with sophisticated yet easy-to-use money management tools designed for individuals, families, and small business owners. Connect all your bank accounts, credit cards, and investment accounts in one secure location, with bank-level encryption protecting your sensitive financial data. The app automatically categorizes transactions, identifies recurring expenses, and provides real-time updates on your spending patterns across dozens of customizable categories. Set monthly budgets for different expense categories and receive instant notifications when you're approaching or exceeding your limits, helping you make informed spending decisions before it's too late. The bill reminder feature ensures you never miss a payment, protecting your credit score and avoiding late fees. Generate comprehensive financial reports that show your income versus expenses, net worth trends, and spending patterns over time, with beautiful charts and graphs that make complex financial data easy to understand. The goal-setting feature helps you plan for major purchases, vacations, or emergency funds by tracking your progress and suggesting optimal savings strategies. Split bills with roommates or track shared expenses with partners using the built-in sharing features. Export your data to popular formats for tax preparation or integration with accounting software. The investment tracking module monitors your portfolio performance and calculates returns. Whether you're trying to pay off debt, save for retirement, or simply understand where your money goes each month, Budget Manager Pro provides the insights and tools you need to achieve financial peace of mind.",
     "size": 28,
     "reviews": 18456,
     "ratingAvg": 4.7,
@@ -72,11 +183,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+    "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=200&h=200&fit=crop",
     "title": "CodeMaster IDE",
     "companyName": "DevTools Corporation",
     "id": 5,
-    "description": "Powerful integrated development environment with syntax highlighting, debugging tools, and support for 50+ programming languages.",
+    "description": "CodeMaster IDE is the ultimate integrated development environment for modern software developers, offering professional-grade coding tools in a sleek, efficient package that works seamlessly across desktop and mobile platforms. With native support for over 50 programming languages including Python, JavaScript, Java, C++, Swift, Kotlin, and more, you can work on any project regardless of your technology stack. The intelligent code completion engine uses machine learning to predict what you're typing and suggests contextually relevant code snippets, dramatically increasing your coding speed and reducing errors. Advanced syntax highlighting with customizable themes helps you quickly identify code structure, while the built-in linter catches potential bugs and style issues before you even run your code. The powerful debugging tools include breakpoints, variable inspection, call stack visualization, and step-through execution, making it easy to identify and fix issues in complex applications. Integrated version control with Git support allows you to commit, push, pull, and manage branches without leaving the editor. The project management features help you organize large codebases with file search, symbol navigation, and code refactoring tools. Code templates and snippets for common patterns save time on repetitive tasks. The terminal integration lets you run scripts, compile code, and execute commands without switching applications. Collaboration features include real-time code sharing, commenting, and pair programming capabilities. Whether you're building mobile apps, web applications, system software, or machine learning models, CodeMaster IDE provides everything you need to write better code faster.",
     "size": 125,
     "reviews": 9823,
     "ratingAvg": 4.9,
@@ -90,11 +201,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1551434678-e076c223a692",
+    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=200&h=200&fit=crop",
     "title": "TaskFlow Organizer",
     "companyName": "Productivity Plus",
     "id": 6,
-    "description": "Organize your tasks, projects, and team collaboration with intuitive kanban boards and deadline tracking features.",
+    "description": "TaskFlow Organizer transforms chaos into clarity by providing a comprehensive project and task management solution that adapts to your workflow, whether you're managing personal to-dos, coordinating team projects, or overseeing complex business initiatives. The flexible kanban board system lets you visualize your work in progress, with customizable columns that match your specific workflow stages. Create tasks with detailed descriptions, attach files and images, set due dates and priorities, and assign them to team members with just a few clicks. The hierarchical task structure supports subtasks and dependencies, allowing you to break down complex projects into manageable pieces while maintaining visibility of the big picture. Automated workflow rules can move tasks between stages, send notifications, and update status based on triggers you define, reducing manual administrative work. The calendar view provides a timeline perspective of all your deadlines and milestones, helping you identify potential scheduling conflicts before they become problems. Time tracking features let you monitor how long tasks actually take, providing valuable data for future project estimates and productivity analysis. Recurring tasks ensure routine activities never slip through the cracks. The powerful search and filter system helps you quickly find specific tasks among thousands of items. Real-time collaboration features include comments, mentions, activity feeds, and instant notifications, keeping everyone informed and aligned. Integration with email, cloud storage, and other business tools creates a unified workspace. Generate reports on team productivity, project progress, and resource allocation. Whether you're using Agile, Scrum, GTD, or your own methodology, TaskFlow Organizer provides the structure and flexibility to work your way.",
     "size": 35,
     "reviews": 22341,
     "ratingAvg": 4.6,
@@ -108,11 +219,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=200&h=200&fit=crop",
     "title": "Language Learning Hub",
     "companyName": "EduTech Global",
     "id": 7,
-    "description": "Learn 30+ languages with interactive lessons, native speaker audio, and gamified progress tracking to keep you motivated.",
+    "description": "Language Learning Hub makes mastering a new language fun, effective, and accessible with scientifically-designed lessons that adapt to your learning style and pace. Choose from over 30 languages including Spanish, French, German, Mandarin, Japanese, Arabic, and many more, each with comprehensive courses developed by linguistic experts and native speakers. The app employs spaced repetition algorithms that optimize your review schedule, ensuring you practice words and phrases at the perfect moment for maximum retention. Interactive lessons combine reading, writing, listening, and speaking exercises to develop well-rounded language skills, while the speech recognition technology provides instant feedback on your pronunciation, helping you sound more like a native speaker. Thousands of real-life dialogues recorded by native speakers expose you to authentic accents, colloquialisms, and cultural context that textbooks often miss. The gamification elements including streaks, achievements, and leaderboards make daily practice engaging and help you build consistent study habits. Progress tracking shows you exactly how many words you know, which skills need attention, and how far you've come since starting your journey. Offline mode allows you to continue learning even without internet connectivity, perfect for commutes or travel. Cultural notes and tips provide insights into customs, etiquette, and interesting facts about countries where your target language is spoken. The conversation practice feature connects you with language exchange partners and AI chatbots for real-world practice. Whether you're learning for travel, career advancement, or personal enrichment, Language Learning Hub makes fluency achievable through consistent, enjoyable practice.",
     "size": 67,
     "reviews": 34567,
     "ratingAvg": 4.7,
@@ -126,11 +237,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1557821552-17105176677c",
+    "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=200&h=200&fit=crop",
     "title": "Recipe Master",
     "companyName": "Culinary Apps Ltd",
     "id": 8,
-    "description": "Discover thousands of recipes with step-by-step instructions, meal planning tools, and smart grocery list generation.",
+    "description": "Recipe Master brings the joy of cooking to your fingertips with an extensive collection of over 50,000 recipes ranging from quick weeknight dinners to elaborate gourmet creations suitable for special occasions. Each recipe includes detailed step-by-step instructions with high-quality photos for every stage, ensuring even novice cooks can achieve professional results. The intelligent search function lets you find recipes based on ingredients you already have, dietary restrictions, cooking time, difficulty level, or cuisine type, eliminating the frustration of searching through irrelevant results. Nutritional information is provided for every recipe, including calories, macronutrients, vitamins, and allergen warnings, making it easy to maintain a healthy diet or accommodate family members with special dietary needs. The meal planning feature allows you to schedule recipes for the week ahead, automatically generating a consolidated shopping list organized by grocery store sections to make shopping efficient. Save your favorite recipes to custom collections, add personal notes about modifications you made, and rate recipes to help other users discover the best dishes. The cooking mode provides a hands-free experience with voice commands and a keep-awake screen, so you can follow along without touching your device with messy hands. Video tutorials for complex techniques like knife skills, folding techniques, or sauce preparation help you master new culinary skills. Share your own recipes with the community, complete with photos and descriptions. Integration with smart kitchen appliances allows you to send cooking instructions directly to your oven or sous vide device. Whether you're meal prepping for the week, impressing dinner guests, or exploring international cuisines, Recipe Master is your complete culinary companion.",
     "size": 42,
     "reviews": 16789,
     "ratingAvg": 4.5,
@@ -144,11 +255,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3",
+    "image": "https://images.unsplash.com/photo-1592210454359-9043f067919b?w=200&h=200&fit=crop",
     "title": "Weather Now Pro",
     "companyName": "SkyWatch Technologies",
     "id": 9,
-    "description": "Accurate weather forecasts with hourly updates, radar maps, severe weather alerts, and 15-day predictions for any location.",
+    "description": "Weather Now Pro delivers hyperlocal weather forecasts with unprecedented accuracy, using data from thousands of personal weather stations and advanced meteorological models to provide minute-by-minute predictions for your exact location. The beautifully designed interface presents complex weather data in an intuitive, easy-to-understand format with customizable widgets for your home screen. Hourly forecasts extend 48 hours into the future, while daily forecasts provide reliable predictions up to 15 days ahead, helping you plan everything from weekend getaways to outdoor events. The interactive radar maps show precipitation, cloud cover, temperature, wind patterns, and severe weather systems in real-time, with smooth animations that let you visualize weather movement and predict when conditions will change. Severe weather alerts provide instant notifications for thunderstorms, tornadoes, hurricanes, floods, winter storms, and other hazardous conditions, with detailed safety information and tracking maps. The air quality index monitoring helps people with respiratory conditions or allergies plan their outdoor activities, while pollen forecasts predict allergen levels for various plant types. Track multiple locations simultaneously, perfect for keeping tabs on weather conditions affecting family members, travel destinations, or business locations. Historical weather data lets you look back at past conditions, useful for planning seasonal activities or verifying weather-related claims. The sunrise and sunset times, moon phases, UV index, humidity levels, barometric pressure, and visibility data provide comprehensive atmospheric information for weather enthusiasts, photographers, and outdoor adventurers. Whether you're planning a beach day, preparing for a storm, or simply deciding what to wear, Weather Now Pro ensures you're always prepared for whatever Mother Nature has in store.",
     "size": 25,
     "reviews": 41253,
     "ratingAvg": 4.4,
@@ -162,11 +273,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1526498460520-4c246339dccb",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=200&h=200&fit=crop",
     "title": "Meditation & Sleep",
     "companyName": "Mindful Living Co",
     "id": 10,
-    "description": "Guided meditation sessions, sleep stories, and calming soundscapes to reduce stress and improve your mental wellbeing.",
+    "description": "Meditation & Sleep is your comprehensive wellness companion designed to reduce stress, improve sleep quality, and cultivate mindfulness through scientifically-backed techniques and soothing audio experiences. The app offers hundreds of guided meditation sessions led by experienced instructors, ranging from quick 5-minute breathing exercises perfect for busy schedules to deep 45-minute sessions for profound relaxation and self-discovery. Topics include stress reduction, anxiety management, better sleep, focus enhancement, self-compassion, gratitude, and emotional healing, ensuring there's something for every need and experience level. The sleep stories feature narrates calming tales in soothing voices, designed to quiet racing thoughts and guide you gently into restful sleep, with new stories added regularly to keep your bedtime routine fresh. An extensive library of ambient soundscapes includes rain, ocean waves, forest sounds, white noise, and binaural beats, which can be mixed and customized to create your perfect relaxation environment. The breathing exercises use visual guides and haptic feedback to teach various techniques like box breathing, alternate nostril breathing, and diaphragmatic breathing, proven to activate the parasympathetic nervous system and promote relaxation. Track your meditation streaks, total time practiced, and mood changes over time to see the tangible benefits of your mindfulness practice. The bedtime reminders and wind-down routine help establish healthy sleep hygiene habits. Offline downloads ensure you can access your favorite content anywhere, even without internet. Whether you're dealing with insomnia, managing stress, seeking personal growth, or simply looking to improve your overall wellbeing, Meditation & Sleep provides the tools and guidance to transform your mental health.",
     "size": 48,
     "reviews": 27894,
     "ratingAvg": 4.8,
@@ -180,11 +291,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop",
     "title": "Analytics Dashboard",
     "companyName": "DataViz Solutions",
     "id": 11,
-    "description": "Visualize your business data with interactive charts, real-time analytics, and customizable reporting tools for informed decisions.",
+    "description": "Analytics Dashboard transforms raw business data into actionable insights through stunning visualizations and powerful analysis tools designed for modern data-driven organizations. Connect to multiple data sources including databases, spreadsheets, cloud services, and APIs to consolidate all your business metrics in one centralized platform. The intuitive drag-and-drop interface makes creating professional charts, graphs, and reports accessible to users without technical expertise, while advanced users can leverage custom SQL queries and calculated fields for sophisticated analysis. Choose from dozens of visualization types including line charts, bar graphs, pie charts, heat maps, geographic maps, scatter plots, and more, each optimized for different types of data relationships. Real-time data updates ensure your dashboards always display current information, critical for monitoring fast-moving metrics like website traffic, sales performance, or production metrics. Custom alerts notify you instantly when key performance indicators exceed thresholds, enabling rapid response to opportunities or problems. The drill-down functionality allows you to click on any data point to explore underlying details, making it easy to investigate anomalies or understand trends at granular levels. Share dashboards with team members, executives, or clients through secure links, scheduled email reports, or embedded web widgets. The mobile-responsive design ensures your data is accessible from any device, anywhere. Collaboration features include annotations, comments, and version history. Export capabilities support various formats for presentations and further analysis. Advanced features include predictive analytics, cohort analysis, funnel visualization, and A/B testing results. Whether you're tracking marketing campaigns, monitoring financial performance, analyzing customer behavior, or optimizing operations, Analytics Dashboard empowers you to make data-driven decisions with confidence.",
     "size": 78,
     "reviews": 8934,
     "ratingAvg": 4.6,
@@ -198,11 +309,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b",
+    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=200&h=200&fit=crop",
     "title": "Note Taking Pro",
     "companyName": "NoteMakers Inc",
     "id": 12,
-    "description": "Capture ideas with rich text formatting, voice notes, sketches, and seamless sync across all your devices.",
+    "description": "Note Taking Pro revolutionizes how you capture, organize, and retrieve information with a versatile digital notebook that goes far beyond simple text notes. The rich text editor supports formatting options like bold, italic, highlights, headers, and bullet lists, allowing you to structure your thoughts clearly and emphasize important information. Insert images directly into your notes by taking photos with your camera or importing from your gallery, perfect for capturing whiteboards, documents, or visual inspiration. The audio recording feature lets you record lectures, meetings, or voice memos while simultaneously typing notes, with timestamps that link your text to specific moments in the recording for easy reference. The handwriting recognition technology converts your stylus or finger drawings into typed text, combining the natural feel of writing with the searchability of digital text. Create sketches, diagrams, and doodles using various pen colors and thicknesses, ideal for visual thinkers, designers, and anyone who thinks better with drawings. Organize notes into notebooks and use tags for flexible categorization that works with your mental model. The powerful search function finds text within notes, handwriting, and even text in images using OCR technology. Seamless synchronization across all your devices ensures your notes are always accessible whether you're on your phone, tablet, or computer. Share notes with colleagues for collaboration, or export to PDF, Word, or plain text formats. The web clipper browser extension captures articles, recipes, and web pages directly into your notes. Set reminders on notes to follow up on action items. Whether you're a student taking lecture notes, a professional capturing meeting minutes, a writer collecting ideas, or simply organizing your thoughts, Note Taking Pro is your ultimate information management system.",
     "size": 38,
     "reviews": 19876,
     "ratingAvg": 4.7,
@@ -216,11 +327,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0",
+    "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=200&h=200&fit=crop",
     "title": "Video Editor Max",
     "companyName": "MediaPro Studios",
     "id": 13,
-    "description": "Create professional videos with timeline editing, transitions, effects, and 4K export capabilities for content creators.",
+    "description": "Video Editor Max delivers professional-grade video editing capabilities in a mobile-friendly package, empowering content creators, social media influencers, and aspiring filmmakers to produce stunning videos without expensive equipment or complicated software. The multi-track timeline allows you to layer video clips, audio tracks, images, and graphics with precision, giving you complete control over every element of your production. Trim, split, merge, and rearrange clips with intuitive gestures, while the magnetic timeline automatically closes gaps when you delete sections. Choose from hundreds of transitions including fades, wipes, zooms, and creative effects to create smooth scene changes that enhance your storytelling. The effects library includes color grading presets, filters, overlays, and animations that can transform the mood and style of your footage instantly. Add professional-looking titles and lower thirds using customizable text templates with various fonts, animations, and positioning options. The audio editing tools let you adjust volume levels, add fade in and out effects, and mix multiple audio tracks including background music, voiceovers, and sound effects. Keyframe animation enables you to create custom motion paths for graphics, adjust effects over time, and add professional polish to your projects. Green screen functionality with chroma key technology allows you to replace backgrounds and create special effects previously only possible in Hollywood studios. Export videos in multiple resolutions including 4K UHD, optimized for various platforms like YouTube, Instagram, TikTok, and professional broadcast. The rendering engine uses hardware acceleration for fast export times. Tutorials and templates help beginners get started quickly while providing room to grow into advanced techniques. Whether you're creating vlogs, music videos, promotional content, or cinematic short films, Video Editor Max provides all the tools you need to bring your vision to life.",
     "size": 156,
     "reviews": 14523,
     "ratingAvg": 4.5,
@@ -234,11 +345,11 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=200&h=200&fit=crop",
     "title": "Travel Planner",
     "companyName": "Wanderlust Apps",
     "id": 14,
-    "description": "Plan your perfect trip with itinerary builders, flight tracking, hotel bookings, and offline maps for seamless travel.",
+    "description": "Travel Planner is your all-in-one travel companion that simplifies every aspect of trip planning and ensures smooth, memorable journeys from departure to return. Build detailed itineraries by adding flights, hotels, restaurants, attractions, and activities, with all information organized chronologically in an easy-to-follow timeline. The intelligent recommendation engine suggests points of interest, hidden gems, and local experiences based on your travel preferences, budget, and the time you have available. Real-time flight tracking provides updates on delays, gate changes, and cancellations, sending notifications directly to your device so you can adjust plans immediately. Book accommodations directly through the app with exclusive deals and price comparisons across hundreds of booking platforms, ensuring you get the best value for your money. The offline maps feature downloads detailed maps of your destination before you travel, providing turn-by-turn navigation without requiring international data plans or WiFi connectivity. Save articles, photos, and recommendations about destinations you want to visit, creating a personalized travel bucket list with notes and inspiration. The currency converter and expense tracker help you manage your budget while traveling, with automatic categorization of spending and conversion to your home currency. Collaborate with travel companions by sharing itineraries, splitting costs, and coordinating activities in real-time. Store digital copies of important documents like passports, visas, travel insurance, and booking confirmations in a secure encrypted vault accessible offline. Discover local transportation options including metro routes, bus schedules, and ride-sharing services. Get weather forecasts for your destination to pack appropriately. The travel journal feature lets you document memories with photos, notes, and location tags. Whether you're planning a weekend getaway, business trip, or around-the-world adventure, Travel Planner ensures nothing falls through the cracks.",
     "size": 52,
     "reviews": 25678,
     "ratingAvg": 4.6,
@@ -252,111 +363,21 @@
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3",
+    "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=200&h=200&fit=crop",
     "title": "Password Vault",
     "companyName": "SecureNet Security",
     "id": 15,
-    "description": "Store and manage all your passwords securely with military-grade encryption and biometric authentication protection.",
+    "description": "Password Vault provides military-grade security for all your sensitive digital credentials, using AES-256 encryption to ensure your passwords, credit cards, and personal information remain completely private and protected from unauthorized access. The zero-knowledge architecture means even our servers cannot access your data, as encryption and decryption happen entirely on your device using your master password that never leaves your control. Generate strong, unique passwords for every account with customizable parameters including length, character types, and complexity requirements, eliminating the dangerous practice of password reuse. The autofill functionality seamlessly integrates with your browser and apps, automatically entering credentials with a single tap or biometric authentication, saving time while maintaining security. Securely store credit card information, bank account details, secure notes, software licenses, and other sensitive data beyond just passwords. The security audit feature analyzes your stored passwords, identifying weak, reused, or compromised credentials and providing actionable recommendations to improve your security posture. Dark web monitoring scans breach databases and alerts you immediately if your email addresses or passwords appear in data leaks, allowing you to change compromised credentials before accounts are accessed. Two-factor authentication support stores and generates time-based one-time passwords for accounts that support 2FA, eliminating the need for separate authenticator apps. Share passwords securely with family members or team members without revealing the actual password, with granular permission controls. Emergency access features allow trusted contacts to request access in case of emergency. Cross-platform synchronization keeps your vault updated across all devices. Regular security reports provide insights into your overall password health. Whether protecting personal accounts, managing business credentials, or securing family digital assets, Password Vault ensures peace of mind in an increasingly connected world.",
     "size": 29,
     "reviews": 31245,
-    "ratingAvg": 4.9,
-    "downloads": 5600000,
-    "ratings": [
-      { "name": "1 star", "count": 312 },
-      { "name": "2 star", "count": 625 },
-      { "name": "3 star", "count": 1562 },
-      { "name": "4 star", "count": 6249 },
-      { "name": "5 star", "count": 22497 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0",
-    "title": "PDF Scanner Plus",
-    "companyName": "DocuScan Technologies",
-    "id": 16,
-    "description": "Scan documents with your camera, convert to PDF, add signatures, and share instantly with OCR text recognition.",
-    "size": 44,
-    "reviews": 20134,
-    "ratingAvg": 4.4,
-    "downloads": 3500000,
-    "ratings": [
-      { "name": "1 star", "count": 603 },
-      { "name": "2 star", "count": 805 },
-      { "name": "3 star", "count": 3020 },
-      { "name": "4 star", "count": 6040 },
-      { "name": "5 star", "count": 9666 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
-    "title": "Workout Timer Pro",
-    "companyName": "FitTime Apps",
-    "id": 17,
-    "description": "Customizable interval timers for HIIT, Tabata, and circuit training with voice coaching and progress tracking features.",
-    "size": 22,
-    "reviews": 15789,
-    "ratingAvg": 4.7,
-    "downloads": 2800000,
-    "ratings": [
-      { "name": "1 star", "count": 158 },
-      { "name": "2 star", "count": 316 },
-      { "name": "3 star", "count": 1263 },
-      { "name": "4 star", "count": 4737 },
-      { "name": "5 star", "count": 9315 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
-    "title": "Team Chat Connect",
-    "companyName": "CollabSoft Inc",
-    "id": 18,
-    "description": "Real-time messaging for teams with channels, file sharing, video calls, and integrations with popular workplace tools.",
-    "size": 61,
-    "reviews": 18932,
     "ratingAvg": 4.5,
-    "downloads": 3300000,
+    "downloads": 2300000,
     "ratings": [
-      { "name": "1 star", "count": 379 },
-      { "name": "2 star", "count": 758 },
-      { "name": "3 star", "count": 2840 },
-      { "name": "4 star", "count": 5680 },
-      { "name": "5 star", "count": 9275 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42",
-    "title": "Calorie Counter",
-    "companyName": "NutritionTrack Labs",
-    "id": 19,
-    "description": "Track your daily nutrition with barcode scanning, meal logging, and macro tracking to achieve your health goals.",
-    "size": 36,
-    "reviews": 29567,
-    "ratingAvg": 4.6,
-    "downloads": 5400000,
-    "ratings": [
-      { "name": "1 star", "count": 591 },
-      { "name": "2 star", "count": 887 },
-      { "name": "3 star", "count": 2957 },
-      { "name": "4 star", "count": 8870 },
-      { "name": "5 star", "count": 16262 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
-    "title": "E-Book Reader",
-    "companyName": "ReadMore Digital",
-    "id": 20,
-    "description": "Read thousands of books with customizable fonts, night mode, bookmarks, and sync your reading progress across devices.",
-    "size": 33,
-    "reviews": 23456,
-    "ratingAvg": 4.8,
-    "downloads": 4500000,
-    "ratings": [
-      { "name": "1 star", "count": 235 },
-      { "name": "2 star", "count": 469 },
-      { "name": "3 star", "count": 1876 },
-      { "name": "4 star", "count": 7037 },
-      { "name": "5 star", "count": 13839 }
+      { "name": "1 star", "count": 290 },
+      { "name": "2 star", "count": 581 },
+      { "name": "3 star", "count": 2178 },
+      { "name": "4 star", "count": 4357 },
+      { "name": "5 star", "count": 7117 }
     ]
   }
 ]

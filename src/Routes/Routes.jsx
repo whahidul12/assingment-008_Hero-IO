@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import { createBrowserRouter } from "react-router";
 import Home from "../Pages/Home/Home";
 import Apps from "../Pages/Apps/Apps";
@@ -13,18 +13,18 @@ export const router = createBrowserRouter([
       {
         index: true,
         path: "/",
-        Component: Home
+        loader: () => fetch("/AllAppData.json"),
+        Component: Home,
       },
       {
         path: "/apps",
-        Component: Apps
+        loader: () => fetch("/AllAppData.json"),
+        Component: Apps,
       },
       {
         path: "/installation",
-        Component: Installation
-      }
-    ]
-  }
+        Component: Installation,
+      },
+    ],
+  },
 ]);
-
-
