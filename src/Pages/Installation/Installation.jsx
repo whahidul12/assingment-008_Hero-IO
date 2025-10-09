@@ -1,17 +1,29 @@
-import React from "react";
+import React, { useState } from "react";
 import { useLoaderData } from "react-router";
 import { getLocalStorage } from "../../Utilities/LocalStorage/LocalStorage";
 import { FaCaretDown } from "react-icons/fa";
-import InstalledAppCard from "../../Components/InstalledAppCard/InstalledAppCard";
+import InstalledAppCard from "../../Components/installedAppCard/installedAppCard";
 
 const Installation = () => {
   const ALL_APP_DATA = useLoaderData();
   const stringFromLocalStorage = getLocalStorage();
   const dataFromLocalStorage = stringFromLocalStorage.map((id) => parseInt(id));
 
-  const allAppsFromLocalStorage = ALL_APP_DATA.filter((app) =>
-    dataFromLocalStorage.includes(app.id),
+  const [installedApps, setInstalledApps] = useState(
+    ALL_APP_DATA.filter((app) => dataFromLocalStorage.includes(app.id)),
   );
+
+  const handleSort = (type) => {
+    const sortedApps = [...installedApps].sort((a, b) => {
+      return type === "descending" ? b.size - a.size : a.size - b.size;
+    });
+
+    setInstalledApps(sortedApps);
+  };
+
+  const onUninstall = (id) => {
+    setInstalledApps(installedApps.filter((app) => app.id !== id));
+  };
 
   return (
     <>
@@ -23,8 +35,8 @@ const Installation = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
       </section>
-      <section className="flex flex-col items-center justify-between md:flex-row">
-        <span>({allAppsFromLocalStorage.length}) Apps Found</span>
+      <section className="flex flex-col items-center justify-between px-4 md:flex-row">
+        <span>({installedApps.length}) Apps Found</span>
         <div className="dropdown dropdown-end">
           <div tabIndex={0} role="button" className="btn m-1">
             Sort By Downloads
@@ -35,17 +47,21 @@ const Installation = () => {
             className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
           >
             <li>
-              <a>High to Low</a>
+              <a onClick={() => handleSort("descending")}>High to Low</a>
             </li>
             <li>
-              <a>Low to High</a>
+              <a onClick={() => handleSort("ascending")}>Low to High</a>
             </li>
           </ul>
         </div>
       </section>
-      <section>
-        {allAppsFromLocalStorage.map((app) => (
-          <InstalledAppCard app={app}></InstalledAppCard>
+      <section className="px-4">
+        {installedApps.map((app) => (
+          <InstalledAppCard
+            key={app.id}
+            app={app}
+            onUninstall={onUninstall}
+          ></InstalledAppCard>
         ))}
       </section>
     </>

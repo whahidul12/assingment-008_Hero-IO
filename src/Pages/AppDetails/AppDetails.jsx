@@ -3,17 +3,15 @@ import { useLoaderData, useParams } from "react-router";
 import icon_download from "../../assets/icon-downloads.png";
 import icon_rating from "../../assets/icon-ratings.png";
 import icon_review from "../../assets/icon-review.png";
-
+import { addToLocalStorage } from "../../Utilities/LocalStorage/LocalStorage";
 import {
   Bar,
   BarChart,
-  CartesianGrid,
-  Legend,
+  ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
 } from "recharts";
-import { addToLocalStorage } from "../../Utilities/LocalStorage/LocalStorage";
 
 const AppDetails = () => {
   const [isInstalled, setIsInstalled] = useState(false);
@@ -38,11 +36,12 @@ const AppDetails = () => {
     ratingAvg,
     downloads,
   } = singleApp;
+  const ratingData = [...singleApp.ratings].reverse();
 
   const downloads_modified = downloads / 1000000;
   const reviews_modified = reviews / 1000;
   return (
-    <section className="mx-auto max-w-7xl px-4">
+    <section className="mx-auto mt-20 max-w-7xl px-4">
       <section className="flex flex-col md:flex-row">
         <img
           className="mx-auto h-64 w-64 sm:max-h-[350px] md:mx-0 md:max-w-[350px]"
@@ -92,25 +91,37 @@ const AppDetails = () => {
         </div>
       </section>
 
-      <section>
-        <BarChart
-          width={730}
-          height={250}
-          data={singleApp.ratings}
-          layout="vertical"
-        >
-          <CartesianGrid strokeDasharray="3 3" />
-          <XAxis dataKey="count" />
-          <YAxis dataKey="name" />
-          <Tooltip />
-          <Legend />
-          <Bar dataKey="count" fill="#8884d8" />
-        </BarChart>
+      <section className="my-20 px-4">
+        <h2 className="mb-6 text-2xl font-semibold text-[#001931]">Ratings</h2>
+        <ResponsiveContainer width="100%" height={300}>
+          <BarChart data={ratingData} layout="vertical">
+            <XAxis tickLine={false} axisLine={false} type="number" />
+            <YAxis
+              tickLine={false}
+              axisLine={false}
+              type="category"
+              dataKey="name"
+            />
+            <Tooltip
+              contentStyle={{
+                backgroundColor: "#f5f5f5",
+                border: "none",
+                borderRadius: "8px",
+                color: "#333",
+                boxShadow: "0 0 9px #333",
+              }}
+              cursor={{ fill: "#00000011" }}
+            />
+            <Bar dataKey="count" fill="#FF8811" />
+          </BarChart>
+        </ResponsiveContainer>
       </section>
 
       <section>
-        <h2>Description</h2>
-        <p className="mt-6 mb-20">{description}</p>
+        <h2 className="mb-6 text-2xl font-semibold text-[#001931]">
+          Description
+        </h2>
+        <p className="mb-20">{description}</p>
       </section>
     </section>
   );
