@@ -1,8 +1,15 @@
-import React from "react";
+import React, { useState } from "react";
 import { useLoaderData } from "react-router";
 import AppCard from "../../Components/AppCard/AppCard";
+
 const Apps = () => {
   const ALL_APP_DATA = useLoaderData();
+  const [search, setSearch] = useState("");
+
+  const totalAppFound = ALL_APP_DATA.filter((app) =>
+    app.title.toLowerCase().includes(search.toLowerCase()),
+  );
+
   return (
     <main className="mx-auto max-w-7xl">
       <section className="pt-20 pb-10 text-center">
@@ -13,9 +20,9 @@ const Apps = () => {
           Explore All Apps on the Market developed by us. We code for Millions
         </p>
       </section>
-      <section className="flex items-center justify-between">
-        <div>({ALL_APP_DATA.length}) Apps Found</div>
-        <div>
+      <section className="flex flex-col items-center justify-between md:flex-row">
+        <div>({totalAppFound.length}) Apps Found</div>
+        <div className="mt-4 w-[300px]">
           <label className="input">
             <svg
               className="h-[1em] opacity-50"
@@ -33,14 +40,20 @@ const Apps = () => {
                 <path d="m21 21-4.3-4.3"></path>
               </g>
             </svg>
-            <input type="search" placeholder="Search Apps" />
+            <input
+              onChange={(e) => setSearch(e.target.value)}
+              type="search"
+              placeholder="Search Apps"
+            />
           </label>
         </div>
       </section>
       <section className="my-4 grid grid-cols-1 place-items-center gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {ALL_APP_DATA.map((app) => (
-          <AppCard key={app.id} app={app}></AppCard>
-        ))}
+        {ALL_APP_DATA.filter((app) =>
+          app.title.toLowerCase().includes(search.toLowerCase()),
+        ).map((app) => {
+          return <AppCard key={app.id} app={app}></AppCard>;
+        })}
       </section>
     </main>
   );
