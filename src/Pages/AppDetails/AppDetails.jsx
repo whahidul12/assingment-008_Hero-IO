@@ -1,8 +1,9 @@
-import React from "react";
+import React, { useState } from "react";
 import { useLoaderData, useParams } from "react-router";
 import icon_download from "../../assets/icon-downloads.png";
 import icon_rating from "../../assets/icon-ratings.png";
 import icon_review from "../../assets/icon-review.png";
+
 import {
   Bar,
   BarChart,
@@ -12,8 +13,16 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import { addToLocalStorage } from "../../Utilities/LocalStorage/LocalStorage";
 
 const AppDetails = () => {
+  const [isInstalled, setIsInstalled] = useState(false);
+
+  const handleAddToInstallList = (id) => {
+    setIsInstalled(true);
+    addToLocalStorage(id);
+  };
+
   const appId = useParams();
   const number_id = parseInt(appId.id);
   const ALL_APP_DATA = useLoaderData();
@@ -22,23 +31,13 @@ const AppDetails = () => {
     image,
     title,
     companyName,
+    id,
     description,
     size,
     reviews,
     ratingAvg,
     downloads,
   } = singleApp;
-  console.log(">>>||||||||||", singleApp.ratings);
-  const allAppReatings = singleApp.ratings.map((rateing) => {
-    console.log(rateing);
-    const appRating = {
-      name: rateing.name,
-      count: rateing.count,
-    };
-    console.log(">>>", appRating);
-  });
-
-  console.log(allAppReatings);
 
   const downloads_modified = downloads / 1000000;
   const reviews_modified = reviews / 1000;
@@ -84,8 +83,11 @@ const AppDetails = () => {
               </h3>
             </div>
           </div>
-          <button className="btn w-60 bg-[#00D390] text-[#f5f5f5] shadow-sm">
-            Install Now ({size} MB)
+          <button
+            onClick={() => handleAddToInstallList(id)}
+            className="btn w-60 bg-[#00D390] text-[#f5f5f5] shadow-sm"
+          >
+            {isInstalled ? "installed" : `Install Now (${size} MB)`}
           </button>
         </div>
       </section>
@@ -101,7 +103,7 @@ const AppDetails = () => {
           <XAxis dataKey="count" />
           <YAxis dataKey="name" />
           <Tooltip />
-          {/* <Legend /> */}
+          <Legend />
           <Bar dataKey="count" fill="#8884d8" />
         </BarChart>
       </section>
