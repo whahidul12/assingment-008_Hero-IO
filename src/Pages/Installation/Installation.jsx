@@ -7,6 +7,8 @@ import {
   TbSortAscendingNumbers,
   TbSortDescendingNumbers,
 } from "react-icons/tb";
+import Swal from "sweetalert2";
+import appNotFoundImg from "../../assets/App-Error.png";
 
 const Installation = () => {
   const ALL_APP_DATA = useLoaderData();
@@ -29,6 +31,28 @@ const Installation = () => {
 
   const onUninstall = (id) => {
     setInstalledApps(installedApps.filter((app) => app.id !== id));
+    let timerInterval;
+    Swal.fire({
+      title: "We're sorry to see you go",
+      html: "Uninstallation will be complete in <b></b> milliseconds.",
+      timer: 2000,
+      timerProgressBar: true,
+      didOpen: () => {
+        Swal.showLoading();
+        const timer = Swal.getPopup().querySelector("b");
+        timerInterval = setInterval(() => {
+          timer.textContent = `${Swal.getTimerLeft()}`;
+        }, 100);
+      },
+      willClose: () => {
+        clearInterval(timerInterval);
+      },
+    }).then((result) => {
+      /* Read more about handling dismissals below */
+      if (result.dismiss === Swal.DismissReason.timer) {
+        console.log("I was closed by the timer");
+      }
+    });
   };
 
   return (
@@ -74,15 +98,24 @@ const Installation = () => {
           </ul>
         </div>
       </section>
-      <section className="px-4">
-        {installedApps.map((app) => (
-          <InstalledAppCard
-            key={app.id}
-            app={app}
-            onUninstall={onUninstall}
-          ></InstalledAppCard>
-        ))}
-      </section>
+      {installedApps.length > 0 ? (
+        <section className="px-4">
+          {installedApps.map((app) => (
+            <InstalledAppCard
+              key={app.id}
+              app={app}
+              onUninstall={onUninstall}
+            ></InstalledAppCard>
+          ))}
+        </section>
+      ) : (
+        <div className="text-center">
+          <img className="mx-auto" src={appNotFoundImg} alt="error image" />
+          <h2 className="my-4 text-4xl font-bold text-[#001931]">
+            You haven't Install any App yet!
+          </h2>
+        </div>
+      )}
     </>
   );
 };

@@ -3,7 +3,10 @@ import { useLoaderData, useParams } from "react-router";
 import icon_download from "../../assets/icon-downloads.png";
 import icon_rating from "../../assets/icon-ratings.png";
 import icon_review from "../../assets/icon-review.png";
-import { addToLocalStorage } from "../../Utilities/LocalStorage/LocalStorage";
+import {
+  addToLocalStorage,
+  getLocalStorage,
+} from "../../Utilities/LocalStorage/LocalStorage";
 import {
   Bar,
   BarChart,
@@ -12,13 +15,39 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import Swal from "sweetalert2";
 
 const AppDetails = () => {
   const [isInstalled, setIsInstalled] = useState(false);
+  const stringFromLocalStorage = getLocalStorage();
+  const dataFromLocalStorage = stringFromLocalStorage.map((id) => parseInt(id));
 
   const handleAddToInstallList = (id) => {
     setIsInstalled(true);
     addToLocalStorage(id);
+    //sweet alert
+    let timerInterval;
+    Swal.fire({
+      title: "Thanks for installing our App",
+      html: "Installation will be complete in <b></b> milliseconds.",
+      timer: 2000,
+      timerProgressBar: true,
+      didOpen: () => {
+        Swal.showLoading();
+        const timer = Swal.getPopup().querySelector("b");
+        timerInterval = setInterval(() => {
+          timer.textContent = `${Swal.getTimerLeft()}`;
+        }, 100);
+      },
+      willClose: () => {
+        clearInterval(timerInterval);
+      },
+    }).then((result) => {
+      /* Read more about handling dismissals below */
+      if (result.dismiss === Swal.DismissReason.timer) {
+        console.log("I was closed by the timer");
+      }
+    });
   };
 
   const appId = useParams();
@@ -82,12 +111,16 @@ const AppDetails = () => {
               </h3>
             </div>
           </div>
-          <button
-            onClick={() => handleAddToInstallList(id)}
-            className="btn w-60 bg-[#00D390] text-[#f5f5f5] shadow-sm"
-          >
-            {isInstalled ? "installed" : `Install Now (${size} MB)`}
-          </button>
+          {
+            <button
+              onClick={() => handleAddToInstallList(id)}
+              className={`btn w-60 bg-[#00D390] text-[#f5f5f5] shadow-sm ${dataFromLocalStorage.find((appId) => appId === id) ? "btn-disabled text-gray-600" : ""}`}
+            >
+              {dataFromLocalStorage.find((appId) => appId === id)
+                ? "installed"
+                : `Install Now (${size} MB)`}
+            </button>
+          }
         </div>
       </section>
 

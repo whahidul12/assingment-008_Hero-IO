@@ -14,7 +14,7 @@ const addToLocalStorage = (id) => {
   if (!dataFromLocalStorage.includes(id)) {
     dataFromLocalStorage.push(id)
   } else {
-    alert("already installed")
+    return;
   }
   const stringFromLocalStorage = JSON.stringify(dataFromLocalStorage);
   localStorage.setItem("appIdList", stringFromLocalStorage);
