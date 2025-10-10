@@ -14,7 +14,7 @@ const ErrorPage = () => {
       <div className="flex min-h-screen flex-col items-center justify-center px-4">
         <div className="text-center">
           <img src={errorImg} alt="error image" />
-          <h2 className="mb-4 text-4xl font-bold text-[#001931]">
+          <h2 className="mb-4 text-3xl font-bold text-[#001931] sm:text-4xl">
             Oops! Page Not Found
           </h2>
           <p className="mb-8 text-xl text-[#627382]">

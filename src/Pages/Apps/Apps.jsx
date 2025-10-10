@@ -14,17 +14,17 @@ const Apps = () => {
   return (
     <>
       {totalAppFound.length > 0 ? (
-        <main className="mx-auto max-w-7xl">
+        <main className="mx-auto max-w-7xl px-4">
           <section className="pt-20 pb-10 text-center">
-            <h1 className="mb-4 text-5xl font-bold text-[#001931]">
+            <h1 className="mb-4 text-4xl font-bold text-[#001931] md:text-5xl">
               Our All Applications
             </h1>
-            <p className="text-xl text-[#627382]">
+            <p className="text-lg text-[#627382] sm:text-xl">
               Explore All Apps on the Market developed by us. We code for
               Millions
             </p>
           </section>
-          <section className="flex flex-col items-center justify-between md:flex-row">
+          <section className="flex flex-col items-center justify-between px-4 md:flex-row">
             <div>({totalAppFound.length}) Apps Found</div>
             <div className="mt-4 w-[300px]">
               <label className="input">
@@ -52,7 +52,7 @@ const Apps = () => {
               </label>
             </div>
           </section>
-          <section className="my-4 grid grid-cols-1 place-items-center gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <section className="my-4 grid grid-cols-1 place-items-center gap-4 px-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {ALL_APP_DATA.filter((app) =>
               app.title.toLowerCase().includes(search.toLowerCase()),
             ).map((app) => {

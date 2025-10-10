@@ -6,29 +6,39 @@ import { Link } from "react-router";
 
 const Hero = () => {
   return (
-    <section className="mx-auto max-w-7xl">
+    <section className="mx-auto max-w-7xl px-4">
       <div className="pt-20 pb-10 text-center">
-        <h1 className="text-7xl font-bold text-[#001931]">
+        <h1 className="text-5xl font-bold text-[#001931] md:text-7xl">
           We Build <br />
           <span className="text-[#9F62F2]">Productive</span> Apps
         </h1>
-        <p className="mx-auto max-w-3xl pt-4 pb-10 text-[#627382]">
+        <p className="mx-auto max-w-3xl px-4 pt-4 pb-10 text-[#627382]">
           HERO.IO, we craft innovative apps designed to make everyday life
           simpler, smarter, and more exciting. Our goal is to turn your ideas
           into digital experiences that truly make an impact.
         </p>
-        <Link to={"https://play.google.com/store/games"}>
-          <button className="btn mr-12 p-6 shadow-lg">
-            <img className="w-8" src={playStore_img} alt="play store icon" />
-            <span className="text-xl font-semibold">Google Play</span>
-          </button>
-        </Link>
-        <Link to={"https://www.apple.com/app-store/"}>
-          <button className="btn p-6 shadow-lg">
-            <img className="w-8" src={appStore_img} alt="app store icon" />
-            <span className="text-xl font-semibold">App Store</span>
-          </button>
-        </Link>
+        <div className="flex flex-col items-center justify-center gap-8 sm:flex-row">
+          <div>
+            <Link to={"https://play.google.com/store/games"}>
+              <button className="btn w-52 p-6 shadow-lg">
+                <img
+                  className="w-8"
+                  src={playStore_img}
+                  alt="play store icon"
+                />
+                <span className="text-xl font-semibold">Google Play</span>
+              </button>
+            </Link>
+          </div>
+          <div>
+            <Link to={"https://www.apple.com/app-store/"}>
+              <button className="btn w-52 p-6 shadow-lg">
+                <img className="w-8" src={appStore_img} alt="app store icon" />
+                <span className="text-xl font-semibold">App Store</span>
+              </button>
+            </Link>
+          </div>
+        </div>
       </div>
       <img
         className="mx-auto h-fit w-4/5 xl:h-[50vh] xl:w-fit"

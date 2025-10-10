@@ -8,10 +8,10 @@ const Appss = () => {
   return (
     <section className="my-20">
       <div className="text-center">
-        <h2 className="mb-4 text-5xl font-bold text-[#001931]">
+        <h2 className="mb-4 text-4xl font-bold text-[#001931] md:text-5xl">
           Trending Apps
         </h2>
-        <p className="text-xl text-[#627382]">
+        <p className="px-4 text-xl text-[#627382]">
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>

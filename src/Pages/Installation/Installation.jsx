@@ -35,7 +35,7 @@ const Installation = () => {
     Swal.fire({
       title: "We're sorry to see you go",
       html: "Uninstallation will be complete in <b></b> milliseconds.",
-      timer: 2000,
+      timer: 1000,
       timerProgressBar: true,
       didOpen: () => {
         Swal.showLoading();
@@ -61,13 +61,13 @@ const Installation = () => {
         <h1 className="mb-4 text-5xl font-bold text-[#001931]">
           Your Installed Apps
         </h1>
-        <p className="text-xl text-[#627382]">
+        <p className="px-4 text-xl text-[#627382]">
           Explore All Trending Apps on the Market developed by us
         </p>
       </section>
       <section className="flex flex-col items-center justify-between px-4 md:flex-row">
         <span>({installedApps.length}) Apps Found</span>
-        <div className="dropdown dropdown-end">
+        <div className="dropdown dropdown-end my-4 md:my-0">
           <div tabIndex={0} role="button" className="btn m-1">
             Sort By Downloads
             {typeOrder === "descending" ? (

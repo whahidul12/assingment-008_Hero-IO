@@ -30,7 +30,7 @@ const AppDetails = () => {
     Swal.fire({
       title: "Thanks for installing our App",
       html: "Installation will be complete in <b></b> milliseconds.",
-      timer: 2000,
+      timer: 1000,
       timerProgressBar: true,
       didOpen: () => {
         Swal.showLoading();

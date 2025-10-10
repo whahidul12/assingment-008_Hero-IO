@@ -1,7 +1,7 @@
 import React from "react";
-import icon_download from "../../assets/icon-downloads.png";
-import icon_rating from "../../assets/icon-ratings.png";
 import { removeFromLocalStorage } from "../../Utilities/LocalStorage/LocalStorage";
+import { MdOutlineFileDownload } from "react-icons/md";
+import { FaStar } from "react-icons/fa";
 
 const InstalledAppCard = ({ app, onUninstall }) => {
   const { image, id, title, downloads, ratingAvg, size } = app;
@@ -18,22 +18,18 @@ const InstalledAppCard = ({ app, onUninstall }) => {
         <img className="mr-4 w-20" src={image} alt={title} />
         <div>
           <h3 className="mb-4 text-xl font-medium">{title}</h3>
-          <div className="flex gap-4">
-            <div className="flex items-center">
-              <img
-                className="mr-1 h-4 w-4"
-                src={icon_download}
-                alt="download"
-              />
-              <span>{downloads_modified}M</span>
-            </div>
-            <div className="flex items-center">
-              <img className="mr-1 h-4 w-4" src={icon_rating} alt="review" />
-              <span>{ratingAvg}</span>
-            </div>
-            <div>
-              <span className="text-[#627382]">{size}MB</span>
-            </div>
+          <div className="flex gap-2 sm:gap-4">
+            <span className="flex items-center px-0 py-1.5 text-[#00D390] sm:px-2.5">
+              <MdOutlineFileDownload className="mr-0 sm:mr-1" />
+              {downloads_modified}M
+            </span>
+            <span className="flex items-center px-0 py-1.5 text-[#FF8811] sm:px-2.5">
+              <FaStar className="mr-0 sm:mr-1" />
+              {ratingAvg}
+            </span>
+            <span className="flex items-center px-0 py-1.5 text-[#627382] sm:px-2.5">
+              {size}MB
+            </span>
           </div>
         </div>
       </div>
