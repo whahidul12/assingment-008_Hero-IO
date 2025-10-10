@@ -3,17 +3,23 @@ import { useLoaderData } from "react-router";
 import { getLocalStorage } from "../../Utilities/LocalStorage/LocalStorage";
 import { FaCaretDown } from "react-icons/fa";
 import InstalledAppCard from "../../Components/installedAppCard/installedAppCard";
+import {
+  TbSortAscendingNumbers,
+  TbSortDescendingNumbers,
+} from "react-icons/tb";
 
 const Installation = () => {
   const ALL_APP_DATA = useLoaderData();
   const stringFromLocalStorage = getLocalStorage();
   const dataFromLocalStorage = stringFromLocalStorage.map((id) => parseInt(id));
+  const [typeOrder, setTypeOrder] = useState("");
 
   const [installedApps, setInstalledApps] = useState(
     ALL_APP_DATA.filter((app) => dataFromLocalStorage.includes(app.id)),
   );
 
   const handleSort = (type) => {
+    setTypeOrder(type);
     const sortedApps = [...installedApps].sort((a, b) => {
       return type === "descending" ? b.size - a.size : a.size - b.size;
     });
@@ -40,17 +46,30 @@ const Installation = () => {
         <div className="dropdown dropdown-end">
           <div tabIndex={0} role="button" className="btn m-1">
             Sort By Downloads
-            <FaCaretDown />
+            {typeOrder === "descending" ? (
+              <TbSortDescendingNumbers className="text-2xl" />
+            ) : typeOrder === "ascending" ? (
+              <TbSortAscendingNumbers className="text-2xl" />
+            ) : (
+              ""
+            )}
+            <FaCaretDown className="animate-bounce" />
           </div>
           <ul
             tabIndex={0}
             className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
           >
             <li>
-              <a onClick={() => handleSort("descending")}>High to Low</a>
+              <a onClick={() => handleSort("descending")}>
+                High to Low
+                <TbSortDescendingNumbers className="text-2xl" />
+              </a>
             </li>
             <li>
-              <a onClick={() => handleSort("ascending")}>Low to High</a>
+              <a onClick={() => handleSort("ascending")}>
+                Low to High
+                <TbSortAscendingNumbers className="text-2xl" />
+              </a>
             </li>
           </ul>
         </div>

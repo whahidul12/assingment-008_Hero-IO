@@ -1,36 +1,57 @@
-import React, { Suspense } from "react";
+import React, { Suspense, lazy } from "react";
 import { createBrowserRouter } from "react-router";
-import Home from "../Pages/Home/Home";
-import Apps from "../Pages/Apps/Apps";
-import Installation from "../Pages/Installation/Installation";
 import Root from "../Pages/Root/Root";
-import AppDetails from "../Pages/AppDetails/AppDetails";
+import LoadingScreen from "../Components/LoadingScreen/LoadingScreen";
+
+// Lazy load components
+const Home = lazy(() => import("../Pages/Home/Home"));
+const Apps = lazy(() => import("../Pages/Apps/Apps"));
+const Installation = lazy(() => import("../Pages/Installation/Installation"));
+const AppDetails = lazy(() => import("../Pages/AppDetails/AppDetails"));
+import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
+    errorElement: <ErrorPage />,
     children: [
       {
         index: true,
         path: "/",
         loader: () => fetch("/AllAppData.json"),
-        Component: Home,
+        element: (
+          <Suspense fallback={<LoadingScreen />}>
+            <Home />
+          </Suspense>
+        ),
       },
       {
         path: "/apps",
         loader: () => fetch("/AllAppData.json"),
-        Component: Apps,
+        element: (
+          <Suspense fallback={<LoadingScreen />}>
+            <Apps />
+          </Suspense>
+        ),
       },
       {
         path: "/installation",
         loader: () => fetch("/AllAppData.json"),
-        Component: Installation,
+        element: (
+          <Suspense fallback={<LoadingScreen />}>
+            <Installation />
+          </Suspense>
+        ),
       },
       {
         path: "/app-details/:id",
         loader: () => fetch("/AllAppData.json"),
-        Component: AppDetails,
+        element: (
+          <Suspense fallback={<LoadingScreen />}>
+            <AppDetails />
+          </Suspense>
+        ),
       },
     ],
   },
