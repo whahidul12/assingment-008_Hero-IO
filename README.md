@@ -5,8 +5,7 @@
 ---
 
 ## 🚀 Live Demo
-
-*(Add your live link here if you deploy the project.)*
+**Live Link:** https://hero-io-ph.netlify.app/
 
 ---
 
